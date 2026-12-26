@@ -1,11 +1,9 @@
 {
   "data": {
-    "keys": [
-      "AIAAAAFVIAPJI6DRK4P7VNSW5B5BPQXJ"
-    ],
+    "keys": [],
     "machines": [],
-    "updated_at": "2026-12-26T16:39:48+08:00",
+    "updated_at": "2026-12-26T16:44:30+08:00",
     "message": "此卡密已被停用，请联系发卡方。"
   },
-  "sig": "ab79ca5d1e7d685ea855a039361ddc8fea6881b2bfc398adca99e138093dede9"
+  "sig": "ee09c2d007a91b6d98dbb195a3181ad1069e4e5bc71dc36a2c3fa7a4fe2ddcae"
 }
